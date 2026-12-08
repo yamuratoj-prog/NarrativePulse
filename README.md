@@ -529,4 +529,5 @@ AnalyzerService(..., generator=gen)
 
 Главный принцип: **автор принимает решения, система учится на них.**
 #   N a r r a t i v e P u l s e  
+ #   N a r r a t i v e P u l s e  
  
